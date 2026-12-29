@@ -1,0 +1,11 @@
+{
+  "name": "RAIDER // ARC Raiders Blueprint Tracker",
+  "short_name": "Raider Tracker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#090d10",
+  "theme_color": "#10091d",
+  "description": "Track ARC Raiders blueprints with saved progress and customizable themes.",
+  "icons": [{"src":"./icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

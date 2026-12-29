@@ -1,41 +1,24 @@
 # RAIDER // ARC Raiders Blueprint Tracker
 
-A static, responsive 91-entry ARC Raiders blueprint checklist with a full appearance editor.
+A responsive, installable static website for tracking the 91 blueprint entries included in this checklist.
 
 ## Features
-- Search, category filters, sorting, hide learned
-- Individual checkboxes and bulk mark/unmark
-- Automatic browser-local blueprint progress saving
-- JSON export/import for progress backups and device transfers
-- Five appearance presets: Wasteland, Speranza, Neon Raider, Stealth Ops, Bright UI
-- Custom colors for page, panels, borders, accents, and text
-- Custom background image by URL or local upload (up to 1.8 MB)
-- Adjustable corners, columns, card density, glow, backdrop, and font
-- Theme export/import and automatic local theme saving
-- ARC Raiders promotional artwork backdrop and ARC Raiders Database blueprint icon
-- PWA manifest, installable app shell, and offline caching for core files
-- Responsive layout for desktop, tablet, and phone
-- No build step, backend, account, or API key required
+- Search, category filters, sorting, hide learned, and bulk mark/unmark.
+- Progress auto-saves in the current browser with `localStorage`.
+- Export/import progress as JSON to transfer between browsers/devices.
+- Five theme presets and full color, background, card, spacing, layout, glow, and font customization.
+- Installable PWA with a service worker and offline app shell.
+- Item cards attempt to load matching ARC Raiders Wiki item artwork through MediaWiki's `Special:FilePath` endpoint. Weapon cards use the base weapon's tier-I image where appropriate. If a specific image is unavailable, the card tries the matching blueprint art and then the shared blueprint icon.
 
-## Publish with GitHub Pages
-1. Upload the contents of this folder to the root of the repository's `main` branch.
-2. Open repository Settings → Pages.
-3. Choose **GitHub Actions** as the source (the included workflow deploys the site).
-4. Wait for the Pages deployment workflow to finish successfully.
+## Run locally
+Open `index.html` in a modern browser. For PWA install/offline support, serve the folder over HTTPS or localhost (for example, GitHub Pages).
 
-## Phone install
-Open the published Pages URL in Safari or Chrome/Edge. On iPhone use Share → Add to Home Screen. On Android use the browser menu → Install app / Add to Home screen.
+## Publish on GitHub Pages
+1. Upload the contents of this folder to the repository's `main` branch.
+2. In **Settings → Pages**, select **GitHub Actions** as the build/deployment source.
+3. Wait for the Pages workflow to complete, then open the Pages URL shown by GitHub.
 
-## Progress and theme storage
-Progress and appearance are saved in localStorage in the current browser/device. They do not automatically sync between devices. Use Export progress / Import progress and Export theme / Import theme to transfer them.
-
-## Artwork note
-The page backdrop uses ARC Raiders store artwork. Blueprint cards use the ARC Raiders Database's generic Blueprint icon; they are not individual weapon/item portraits. The game artwork and blueprint thumbnail are loaded from their source hosts, so those visuals require an internet connection. The checklist itself remains usable offline after the app shell is cached.
-
-## Credits and disclaimer
-Unofficial fan-made tracker. ARC Raiders and related marks/artwork belong to Embark Studios / their respective rights holders. Not affiliated with or endorsed by Embark Studios. Blueprint names are a community reference list and should be checked against the current in-game pool.
-
-References:
-- https://store.steampowered.com/app/1808500/ARC_Raiders/
-- https://ardb.tools/items/blueprint
-- https://arcraiders.wiki/wiki/Blueprints
+## Important notes
+- Progress and appearance settings are saved separately in each browser/device. Use the JSON export/import controls to transfer them; this package does not include cloud account sync.
+- Individual item art is loaded from the ARC Raiders Wiki and requires an internet connection. The game and wiki artwork are third-party copyrighted assets; this project does not claim ownership.
+- The checklist's 91 names are retained from the supplied tracker dataset. The live game blueprint pool can change; compare against the current wiki list when updating the checklist.
